@@ -11,9 +11,9 @@ This document outlines security best practices and guidelines for the Terrapin N
 - **Action Required**: Create `.env` file with your Firebase configuration
 
 ### 2. Dependency Vulnerabilities
-- **Issue**: 151 security vulnerabilities in dependencies
-- **Fix**: Update dependencies to latest secure versions
-- **Action Required**: Run `npm audit fix --force` and test thoroughly
+- **Issue**: 151 security vulnerabilities in dependencies (264 by December 2026)
+- **Fix**: Replaced the unmaintained `react-scripts` 3 build with Vite, and upgraded Firebase 6 → 13 (compat API), google-map-react 0.34 → 2.2.5, React 16.2 → 16.14 and react-router-dom 4.2 → 4.3
+- **Status**: Implemented. `npm audit` reports 0 vulnerabilities. Run `npm audit` before each release.
 
 ### 3. Input Validation
 - **Issue**: No input validation or sanitization
