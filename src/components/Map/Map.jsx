@@ -15,7 +15,7 @@ class DataMap extends React.Component {
     return (
       <div className="map" style={{width:"100%", height:"25em"}}>
       <GoogleMap
-        bootstrapURLKeys ={{key: "AIzaSyD9dj2ywbl2jTN_qw8JAtxgrB_y47OBfiE"}}
+        bootstrapURLKeys ={{key: process.env.REACT_APP_GOOGLE_MAPS_API_KEY}}
         defaultCenter={this.props.center}
         defaultZoom={this.props.zoom}
       >
