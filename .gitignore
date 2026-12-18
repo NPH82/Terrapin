@@ -11,6 +11,11 @@
 
 # misc
 .DS_Store
+
+# local secrets (API keys); .env.example stays tracked
+.env
+.env.*
+!.env.example
 .env.local
 .env.development.local
 .env.test.local

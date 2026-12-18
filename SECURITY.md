@@ -9,7 +9,7 @@ This document outlines security best practices and guidelines for the Terrapin N
 - **Issue**: Firebase API keys were hardcoded in client-side code
 - **Fix**: Moved all sensitive configuration to environment variables
 - **Action Required**: Create `.env` file with your Firebase configuration
-- **Google Maps key (December 2026)**: the Maps key in `src/components/Map/Map.jsx` was also hardcoded and is still in this repository's history. The map now reads `REACT_APP_GOOGLE_MAPS_API_KEY`. Restrict the key to this site's address (HTTP referrer) and to the Maps JavaScript API in Google Cloud, or regenerate it.
+- **Google Maps key (December 2026)**: the Maps key in `src/components/Map/Map.jsx` was also hardcoded and is still in this repository's history. The map now reads `REACT_APP_GOOGLE_MAPS_API_KEY`. Restrict the key to this site's address (HTTP referrer) and to the Maps JavaScript API in Google Cloud, or regenerate it. That key was deleted in Google Cloud on December 18, 2026, so the copy in history no longer works, and `.env` is now gitignored so a replacement key can't be committed by accident.
 
 ### 2. Dependency Vulnerabilities
 - **Issue**: 151 security vulnerabilities in dependencies (264 by December 2026)

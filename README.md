@@ -1,3 +1,15 @@
+# Terrapin Nesting
+
+## Setting your API keys
+
+The app reads its Firebase and Google Maps keys from a local `.env` file, which git ignores.
+
+```bash
+cp .env.example .env
+```
+
+Then fill in the values in `.env`. The Google Maps key goes in `REACT_APP_GOOGLE_MAPS_API_KEY`. Use a browser key restricted to your site's address and to the Maps JavaScript API in Google Cloud. Never paste a key into the source code. For a hosted build, set the same variables in the host's environment settings.
+
 This project was bootstrapped with [Create React App](https://github.com/facebookincubator/create-react-app).
 
 Below you will find some information on how to perform common tasks.<br>
